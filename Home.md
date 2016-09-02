@@ -36,5 +36,5 @@ And that's it! You can now visit your http://site/admin/logs URL to see the logs
 
 # To do
 
-- Finish writing real-time file-to-database log reader
+- Finish writing real-time file-to-database log reader
 - Write module for architecture analysis
